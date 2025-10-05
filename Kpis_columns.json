@@ -1,0 +1,9 @@
+
+
+
+{"columns": [
+        "VS.MeanRTWP(dBm)",
+        "VS.HSDPA.RAB.SuccEstab.Rate(%)",
+        "HSDPA Total Traffic (M Bytes)(MB)",
+        "VS.RRC.AttConnEstab.Sum"
+    ]}
